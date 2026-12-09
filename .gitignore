@@ -11,3 +11,6 @@ wheels/
 
 # Game State
 game_state.jsonl
+
+# Game Events
+game_events.jsonl
